@@ -1,0 +1,10 @@
+*.pem
+*.key
+.env
+.aws/
+credentials
+*.dump
+*.sql
+*.log
+__pycache__/
+.ipynb_checkpoints/
