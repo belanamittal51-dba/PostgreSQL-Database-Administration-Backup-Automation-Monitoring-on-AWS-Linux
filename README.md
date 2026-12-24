@@ -6,6 +6,13 @@
 
 I am building a beginner-to-junior DBA portfolio through practical labs covering installation and configuration, database operations, role-based access control, backup and restore, automation, monitoring, and safe troubleshooting. These repositories are educational lab projects—not claims of production DBA employment or production deployment. Please review each project's steps and evidence; I list only skills I can explain and demonstrate.
 
+## Candidate Profile and Contact
+
+- **Email:** belanamittal51@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/b-mittal-9030212b7/
+- **GitHub:** https://github.com/belanamittal51-dba
+- **Profile / job-search kit:** [docs/PROFILE-AND-JOB-SEARCH-KIT.md](docs/PROFILE-AND-JOB-SEARCH-KIT.md)
+
 ## Other PostgreSQL DBA Projects
 
 - [Installation, Configuration & Verification on Linux Server](https://github.com/belanamittal51-dba/PostgreSQL-Installation-Configuration-Verification-on-Linux-Server)
