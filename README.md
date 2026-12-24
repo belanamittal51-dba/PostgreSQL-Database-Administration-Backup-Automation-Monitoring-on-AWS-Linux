@@ -1,4 +1,19 @@
-# PostgreSQL Database Administration, Backup Automation & Monitoring on AWS Linux
+# PostgreSQL DBA Fresher Portfolio — B Mittal
+
+**Target roles:** PostgreSQL DBA Fresher | Junior DBA | Database Support | SQL / Database Operations Intern  
+**Location preference:** Bhubaneswar, Odisha (onsite/hybrid) and Remote / Work From Home anywhere in India  
+**Core learning stack:** PostgreSQL, SQL, Linux, AWS EC2/S3 lab concepts, Bash, Cron, psql, pg_dump, pg_restore, DBeaver, Git/GitHub
+
+I am building a beginner-to-junior DBA portfolio through practical labs covering installation and configuration, database operations, role-based access control, backup and restore, automation, monitoring, and safe troubleshooting. These repositories are educational lab projects—not claims of production DBA employment or production deployment. Please review each project's steps and evidence; I list only skills I can explain and demonstrate.
+
+## Other PostgreSQL DBA Projects
+
+- [Installation, Configuration & Verification on Linux Server](https://github.com/belanamittal51-dba/PostgreSQL-Installation-Configuration-Verification-on-Linux-Server)
+- [User, Role & Privilege Management / RBAC](https://github.com/belanamittal51-dba/PostgreSQL-User-Role-Management-DBA-Project)
+- [Database Creation & DDL/DML Operations](https://github.com/belanamittal51-dba/PostgreSQL-Database-Creation-DDL-DML-Operations-Production-DBA)
+- [Backup, Restore, Recovery & Automation](https://github.com/belanamittal51-dba/Postgresql-Backup-Restore-Recovery-Automation)
+
+---
 
 ## Project Overview
 
